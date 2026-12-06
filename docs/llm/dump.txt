@@ -1,6 +1,6 @@
 ===============================================================================
 PROJECT EXPORT (GIT TRACKED ONLY)
-Generated: Sun Dec  6 10:38:21 AM EST 2026
+Generated: Sun Dec  6 10:56:13 AM EST 2026
 Project Path: /home/kushal/src/kotlin/matchthreekotlin
 ===============================================================================
 
@@ -8,6 +8,9 @@ DIRECTORY STRUCTURE:
 ===================
 ├── .gitattributes
 ├── .gitignore
+├── docs
+│   └── llm
+│       └── dump.txt
 └── export.sh
 
 FILE CONTENTS:

@@ -1,0 +1,9 @@
+==============================================
+  Generating Clean Project Export
+==============================================
+Generating directory structure...
+Collecting and cleaning file contents...
+Processed: .gitattributes
+Processed: .gitignore
+
+Export Complete: docs/llm/dump.txt
