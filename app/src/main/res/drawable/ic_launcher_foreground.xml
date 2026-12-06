@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Three gems in a row: a red circle, a yellow diamond and a blue circle, with a gold underline. -->
+    <path android:fillColor="#FFFF5A5F" android:pathData="M34,54m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path android:fillColor="#FFFFCE31" android:pathData="M54,42L65,54L54,66L43,54Z" />
+    <path android:fillColor="#FF4FA3FF" android:pathData="M74,54m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+    <path android:fillColor="#99FFFFFF" android:pathData="M30,50m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path android:fillColor="#99FFFFFF" android:pathData="M70,50m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path android:fillColor="#FFFFCE31" android:pathData="M26,70h56v4h-56z" />
+</vector>
