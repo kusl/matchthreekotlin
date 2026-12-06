@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+.kotlin/
+build/
+/local.properties
+/captures
+.externalNativeBuild
+.cxx
+.DS_Store
+.idea/
+
+# Signing material: CI decodes the keystore into $RUNNER_TEMP, never into the checkout.
+*.keystore
+*.jks
+*.keystore.base64
+keystore.properties
+docs/llm/secrets.md
