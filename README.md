@@ -74,7 +74,9 @@ Each release has one APK, `matchthreekotlin-<version>.apk`, that runs on every d
    compare it with the value Obtainium or Android shows before the first install. Every later
    release must have the same fingerprint.
 
-Signing certificate SHA-256: *see the notes of the first release.*
+Signing certificate SHA-256:
+17:5C:D8:42:19:40:82:B5:36:63:BF:B6:D8:E0:EB:B6:56:CC:11:EF:C6:A6:B7:4E:E4:B1:92:4D:65:EC:07:F1
+(175cd842194082b53663bfb6d8e0ebb656cc11efc6a6b74ee4b1924d65ec07f1)
 
 ## Build
 
