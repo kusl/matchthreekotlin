@@ -598,3 +598,555 @@ kushal@fedora:~/src/kotlin/matchthreekotlin$
 
 
 
+==============================================
+  Generating Clean Project Export
+==============================================
+Generating directory structure...
+Collecting and cleaning file contents...
+Processed: .gitattributes
+Processed: .github/dependabot.yml
+Processed: .github/workflows/pr-check.yml
+Processed: .github/workflows/release.yml
+Processed: .gitignore
+Processed: LICENSE
+Processed: README.md
+Processed: app/build.gradle.kts
+Processed: app/proguard-rules.pro
+Processed: app/src/main/AndroidManifest.xml
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/MainActivity.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/MatchThreeApp.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/data/Progress.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/data/ProgressRepository.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/game/AutoPlayer.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/game/BestMoveFinder.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/game/Board.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/game/Game.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/game/LevelGenerator.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/game/Rng.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/game/Rules.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/ui/AppRoot.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/ui/SoundPlayer.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/ui/components/Components.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/ui/game/BoardView.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/ui/game/GameScreen.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/ui/game/GameViewModel.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/ui/home/HomeScreen.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/ui/howto/HowToPlayScreen.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/ui/levels/LevelSelectScreen.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/ui/settings/EmojiPicker.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/ui/settings/SettingsScreen.kt
+Processed: app/src/main/java/com/github/kusl/matchthreekotlin/ui/theme/Theme.kt
+Processed: app/src/main/res/drawable/ic_arrow_back.xml
+Processed: app/src/main/res/drawable/ic_fast_forward.xml
+Processed: app/src/main/res/drawable/ic_launcher_foreground.xml
+Processed: app/src/main/res/drawable/ic_launcher_monochrome.xml
+Processed: app/src/main/res/drawable/ic_lock.xml
+Processed: app/src/main/res/drawable/ic_refresh.xml
+Processed: app/src/main/res/drawable/ic_star.xml
+Processed: app/src/main/res/drawable/ic_stop.xml
+Processed: app/src/main/res/mipmap-anydpi/ic_launcher.xml
+Processed: app/src/main/res/mipmap-anydpi/ic_launcher_round.xml
+Processed: app/src/main/res/values/colors.xml
+Processed: app/src/main/res/values/strings.xml
+Processed: app/src/main/res/values/themes.xml
+Processed: app/src/test/java/com/github/kusl/matchthreekotlin/data/ProgressTest.kt
+Processed: app/src/test/java/com/github/kusl/matchthreekotlin/game/AutoPlayerTest.kt
+Processed: app/src/test/java/com/github/kusl/matchthreekotlin/game/LevelGeneratorTest.kt
+Processed: app/src/test/java/com/github/kusl/matchthreekotlin/game/RulesTest.kt
+Processed: app/src/test/java/com/github/kusl/matchthreekotlin/ui/ScreensTest.kt
+Processed: build.gradle.kts
+Processed: docs/architecture.md
+Processed: gradle.properties
+Processed: gradle/gradle-daemon-jvm.properties
+Processed: gradle/libs.versions.toml
+Processed: gradle/wrapper/gradle-wrapper.properties
+Processed: gradlew
+Processed: gradlew.bat
+Processed: settings.gradle.kts
+
+Export Complete: docs/llm/dump.txt
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+kushal@fedora:~/src/kotlin/Seal$ cd /home/kushal/src/kotlin/matchthreekotlin/; time bash export.sh >> /home/kushal/src/kotlin/matchthreekotlin/docs/llm/output.txt
+
+real	0m0.057s
+user	0m0.016s
+sys	0m0.030s
+kushal@fedora:~/src/kotlin/matchthreekotlin$ cd ~/src/kotlin/matchthreekotlin; git add -A && git commit -m "Initial files" && git push -u origin main; git checkout -b rewrite; unzip -o ~/Downloads/matchthreekotlin.zip; git add -A && git commit -m "Rewrite match three in Kotlin and Compose with autoplay"; git push -u origin rewrite;
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+Switched to a new branch 'rewrite'
+Archive:  /home/kushal/Downloads/matchthreekotlin.zip
+  inflating: build.gradle.kts        
+  inflating: .gitattributes          
+  inflating: settings.gradle.kts     
+  inflating: gradlew                 
+   creating: .github/
+  inflating: .github/dependabot.yml  
+   creating: .github/workflows/
+  inflating: .github/workflows/pr-check.yml  
+  inflating: .github/workflows/release.yml  
+   creating: app/
+  inflating: app/build.gradle.kts    
+   creating: app/src/
+   creating: app/src/test/
+   creating: app/src/test/java/
+   creating: app/src/test/java/com/
+   creating: app/src/test/java/com/github/
+   creating: app/src/test/java/com/github/kusl/
+   creating: app/src/test/java/com/github/kusl/matchthreekotlin/
+   creating: app/src/test/java/com/github/kusl/matchthreekotlin/ui/
+  inflating: app/src/test/java/com/github/kusl/matchthreekotlin/ui/ScreensTest.kt  
+   creating: app/src/test/java/com/github/kusl/matchthreekotlin/game/
+  inflating: app/src/test/java/com/github/kusl/matchthreekotlin/game/AutoPlayerTest.kt  
+  inflating: app/src/test/java/com/github/kusl/matchthreekotlin/game/RulesTest.kt  
+  inflating: app/src/test/java/com/github/kusl/matchthreekotlin/game/LevelGeneratorTest.kt  
+   creating: app/src/test/java/com/github/kusl/matchthreekotlin/data/
+  inflating: app/src/test/java/com/github/kusl/matchthreekotlin/data/ProgressTest.kt  
+   creating: app/src/main/
+   creating: app/src/main/java/
+   creating: app/src/main/java/com/
+   creating: app/src/main/java/com/github/
+   creating: app/src/main/java/com/github/kusl/
+   creating: app/src/main/java/com/github/kusl/matchthreekotlin/
+   creating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/SoundPlayer.kt  
+   creating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/levels/
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/levels/LevelSelectScreen.kt  
+   creating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/components/
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/components/Components.kt  
+   creating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/game/
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/game/GameViewModel.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/game/GameScreen.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/game/BoardView.kt  
+   creating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/theme/
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/theme/Theme.kt  
+   creating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/howto/
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/howto/HowToPlayScreen.kt  
+   creating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/settings/
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/settings/SettingsScreen.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/settings/EmojiPicker.kt  
+   creating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/home/
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/home/HomeScreen.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/ui/AppRoot.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/MainActivity.kt  
+   creating: app/src/main/java/com/github/kusl/matchthreekotlin/game/
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/game/Rules.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/game/Board.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/game/BestMoveFinder.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/game/AutoPlayer.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/game/Game.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/game/Rng.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/game/LevelGenerator.kt  
+   creating: app/src/main/java/com/github/kusl/matchthreekotlin/data/
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/data/Progress.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/data/ProgressRepository.kt  
+  inflating: app/src/main/java/com/github/kusl/matchthreekotlin/MatchThreeApp.kt  
+   creating: app/src/main/res/
+   creating: app/src/main/res/values/
+  inflating: app/src/main/res/values/strings.xml  
+  inflating: app/src/main/res/values/themes.xml  
+  inflating: app/src/main/res/values/colors.xml  
+   creating: app/src/main/res/mipmap-anydpi/
+  inflating: app/src/main/res/mipmap-anydpi/ic_launcher_round.xml  
+  inflating: app/src/main/res/mipmap-anydpi/ic_launcher.xml  
+   creating: app/src/main/res/drawable/
+  inflating: app/src/main/res/drawable/ic_lock.xml  
+  inflating: app/src/main/res/drawable/ic_stop.xml  
+  inflating: app/src/main/res/drawable/ic_fast_forward.xml  
+  inflating: app/src/main/res/drawable/ic_star.xml  
+  inflating: app/src/main/res/drawable/ic_launcher_foreground.xml  
+  inflating: app/src/main/res/drawable/ic_launcher_monochrome.xml  
+  inflating: app/src/main/res/drawable/ic_refresh.xml  
+  inflating: app/src/main/res/drawable/ic_arrow_back.xml  
+  inflating: app/src/main/AndroidManifest.xml  
+  inflating: app/proguard-rules.pro  
+  inflating: README.md               
+  inflating: LICENSE                 
+  inflating: .gitignore              
+  inflating: gradle.properties       
+   creating: gradle/
+   creating: gradle/wrapper/
+  inflating: gradle/wrapper/gradle-wrapper.jar  
+  inflating: gradle/wrapper/gradle-wrapper.properties  
+  inflating: gradle/libs.versions.toml  
+  inflating: gradle/gradle-daemon-jvm.properties  
+  inflating: gradlew.bat             
+  inflating: docs/architecture.md    
+[rewrite f6ced82] Rewrite match three in Kotlin and Compose with autoplay
+ 59 files changed, 6811 insertions(+)
+ create mode 100644 .github/dependabot.yml
+ create mode 100644 .github/workflows/pr-check.yml
+ create mode 100644 .github/workflows/release.yml
+ create mode 100644 LICENSE
+ create mode 100644 README.md
+ create mode 100644 app/build.gradle.kts
+ create mode 100644 app/proguard-rules.pro
+ create mode 100644 app/src/main/AndroidManifest.xml
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/MainActivity.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/MatchThreeApp.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/data/Progress.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/data/ProgressRepository.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/game/AutoPlayer.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/game/BestMoveFinder.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/game/Board.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/game/Game.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/game/LevelGenerator.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/game/Rng.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/game/Rules.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/ui/AppRoot.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/ui/SoundPlayer.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/ui/components/Components.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/ui/game/BoardView.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/ui/game/GameScreen.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/ui/game/GameViewModel.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/ui/home/HomeScreen.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/ui/howto/HowToPlayScreen.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/ui/levels/LevelSelectScreen.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/ui/settings/EmojiPicker.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/ui/settings/SettingsScreen.kt
+ create mode 100644 app/src/main/java/com/github/kusl/matchthreekotlin/ui/theme/Theme.kt
+ create mode 100644 app/src/main/res/drawable/ic_arrow_back.xml
+ create mode 100644 app/src/main/res/drawable/ic_fast_forward.xml
+ create mode 100644 app/src/main/res/drawable/ic_launcher_foreground.xml
+ create mode 100644 app/src/main/res/drawable/ic_launcher_monochrome.xml
+ create mode 100644 app/src/main/res/drawable/ic_lock.xml
+ create mode 100644 app/src/main/res/drawable/ic_refresh.xml
+ create mode 100644 app/src/main/res/drawable/ic_star.xml
+ create mode 100644 app/src/main/res/drawable/ic_stop.xml
+ create mode 100644 app/src/main/res/mipmap-anydpi/ic_launcher.xml
+ create mode 100644 app/src/main/res/mipmap-anydpi/ic_launcher_round.xml
+ create mode 100644 app/src/main/res/values/colors.xml
+ create mode 100644 app/src/main/res/values/strings.xml
+ create mode 100644 app/src/main/res/values/themes.xml
+ create mode 100644 app/src/test/java/com/github/kusl/matchthreekotlin/data/ProgressTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/matchthreekotlin/game/AutoPlayerTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/matchthreekotlin/game/LevelGeneratorTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/matchthreekotlin/game/RulesTest.kt
+ create mode 100644 app/src/test/java/com/github/kusl/matchthreekotlin/ui/ScreensTest.kt
+ create mode 100644 build.gradle.kts
+ create mode 100644 docs/architecture.md
+ create mode 100644 gradle.properties
+ create mode 100644 gradle/gradle-daemon-jvm.properties
+ create mode 100644 gradle/libs.versions.toml
+ create mode 100644 gradle/wrapper/gradle-wrapper.jar
+ create mode 100644 gradle/wrapper/gradle-wrapper.properties
+ create mode 100755 gradlew
+ create mode 100644 gradlew.bat
+ create mode 100644 settings.gradle.kts
+Enumerating objects: 109, done.
+Counting objects: 100% (109/109), done.
+Delta compression using up to 16 threads
+Compressing objects: 100% (92/92), done.
+Writing objects: 100% (103/103), 135.99 KiB | 19.43 MiB/s, done.
+Total 103 (delta 14), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (14/14), completed with 1 local object.
+remote: 
+remote: Create a pull request for 'rewrite' on GitHub by visiting:
+remote:      https://github.com/kusl/matchthreekotlin/pull/new/rewrite
+remote: 
+To github.com:kusl/matchthreekotlin.git
+ * [new branch]      rewrite -> rewrite
+branch 'rewrite' set up to track 'origin/rewrite'.
+kushal@fedora:~/src/kotlin/matchthreekotlin$ cd /home/kushal/src/kotlin/matchthreekotlin/; time bash export.sh >> /home/kushal/src/kotlin/matchthreekotlin/docs/llm/output.txt
+
+real	0m0.614s
+user	0m0.315s
+sys	0m0.398s
+kushal@fedora:~/src/kotlin/matchthreekotlin$ cd /home/kushal/src/kotlin/matchthreekotlin/; time git switch main
+Switched to branch 'main'
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+real	0m0.016s
+user	0m0.001s
+sys	0m0.006s
+kushal@fedora:~/src/kotlin/matchthreekotlin$ cd /home/kushal/src/kotlin/matchthreekotlin/; time git switch main; git status; time git remote show origin; time git fetch; time git pull; time git status;
+Already on 'main'
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+real	0m0.003s
+user	0m0.000s
+sys	0m0.003s
+On branch main
+Your branch is ahead of 'origin/main' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+* remote origin
+  Fetch URL: git@github.com:kusl/matchthreekotlin.git
+  Push  URL: git@github.com:kusl/matchthreekotlin.git
+  HEAD branch: main
+  Remote branches:
+    main    tracked
+    rewrite tracked
+  Local branches configured for 'git pull':
+    main    merges with remote main
+    rewrite merges with remote rewrite
+  Local refs configured for 'git push':
+    main    pushes to main    (local out of date)
+    rewrite pushes to rewrite (fast-forwardable)
+
+real	0m0.493s
+user	0m0.005s
+sys	0m0.012s
+remote: Enumerating objects: 109, done.
+remote: Counting objects: 100% (109/109), done.
+remote: Compressing objects: 100% (78/78), done.
+remote: Total 103 (delta 14), reused 101 (delta 14), pack-reused 0 (from 0)
+Receiving objects: 100% (103/103), 136.02 KiB | 3.40 MiB/s, done.
+Resolving deltas: 100% (14/14), completed with 1 local object.
+From github.com:kusl/matchthreekotlin
+   a6ebd40..69dacaf  main       -> origin/main
+
+real	0m0.511s
+user	0m0.012s
+sys	0m0.021s
+hint: You have divergent branches and need to specify how to reconcile them.
+hint: You can do so by running one of the following commands sometime before
+hint: your next pull:
+hint:
+hint:   git config pull.rebase false  # merge
+hint:   git config pull.rebase true   # rebase
+hint:   git config pull.ff only       # fast-forward only
+hint:
+hint: You can replace "git config" with "git config --global" to set a default
+hint: preference for all repositories. You can also pass --rebase, --no-rebase,
+hint: or --ff-only on the command line to override the configured default per
+hint: invocation.
+fatal: Need to specify how to reconcile divergent branches.
+
+real	0m0.468s
+user	0m0.011s
+sys	0m0.009s
+On branch main
+Your branch and 'origin/main' have diverged,
+and have 1 and 2 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+nothing to commit, working tree clean
+
+real	0m0.002s
+user	0m0.000s
+sys	0m0.002s
+kushal@fedora:~/src/kotlin/matchthreekotlin$ cd /home/kushal/src/kotlin/matchthreekotlin/; time git switch main; git status; time git remote show origin; time git fetch; time git pull --rebase origin main --stragegy-option=theirs; time git status;
+Already on 'main'
+Your branch and 'origin/main' have diverged,
+and have 1 and 2 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+real	0m0.003s
+user	0m0.001s
+sys	0m0.002s
+On branch main
+Your branch and 'origin/main' have diverged,
+and have 1 and 2 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+nothing to commit, working tree clean
+* remote origin
+  Fetch URL: git@github.com:kusl/matchthreekotlin.git
+  Push  URL: git@github.com:kusl/matchthreekotlin.git
+  HEAD branch: main
+  Remote branches:
+    main    tracked
+    rewrite tracked
+  Local branches configured for 'git pull':
+    main    merges with remote main
+    rewrite merges with remote rewrite
+  Local refs configured for 'git push':
+    main    pushes to main    (local out of date)
+    rewrite pushes to rewrite (fast-forwardable)
+
+real	0m0.480s
+user	0m0.009s
+sys	0m0.004s
+
+real	0m0.486s
+user	0m0.010s
+sys	0m0.008s
+error: unknown option `stragegy-option=theirs'
+usage: git pull [<options>] [<repository> [<refspec>...]]
+
+    -v, --[no-]verbose    be more verbose
+    -q, --[no-]quiet      be more quiet
+    --[no-]progress       force progress reporting
+    --[no-]recurse-submodules[=<on-demand>]
+                          control for recursive fetching of submodules
+
+Options related to merging
+    -r, --[no-]rebase[=(false|true|merges|interactive)]
+                          incorporate changes by rebasing rather than merging
+    -n                    do not show a diffstat at the end of the merge
+    --[no-]stat           show a diffstat at the end of the merge
+    --[no-]compact-summary
+                          show a compact-summary at the end of the merge
+    --[no-]log[=<n>]      add (at most <n>) entries from shortlog to merge commit message
+    --[no-]signoff[=...]  add a Signed-off-by trailer
+    --[no-]squash         create a single commit instead of doing a merge
+    --[no-]commit         perform a commit if the merge succeeds (default)
+    --[no-]edit           edit message before committing
+    --[no-]cleanup <mode> how to strip spaces and #comments from message
+    --[no-]ff             allow fast-forward
+    --ff-only             abort if fast-forward is not possible
+    --[no-]verify         control use of pre-merge-commit and commit-msg hooks
+    --[no-]verify-signatures
+                          verify that the named commit has a valid GPG signature
+    --[no-]autostash      automatically stash/stash pop before and after
+    -s, --[no-]strategy <strategy>
+                          merge strategy to use
+    -X, --[no-]strategy-option <option=value>
+                          option for selected merge strategy
+    -S, --[no-]gpg-sign[=<key-id>]
+                          GPG sign commit
+    --[no-]allow-unrelated-histories
+                          allow merging unrelated histories
+
+Options related to fetching
+    --[no-]all            fetch from all remotes
+    -a, --[no-]append     append to .git/FETCH_HEAD instead of overwriting
+    --[no-]upload-pack <path>
+                          path to upload pack on remote end
+    -f, --[no-]force      force overwrite of local branch
+    -t, --[no-]tags       fetch all tags and associated objects
+    -p, --[no-]prune      prune remote-tracking branches no longer on remote
+    -j, --[no-]jobs[=<n>] number of submodules pulled in parallel
+    --[no-]dry-run        dry run
+    -k, --[no-]keep       keep downloaded pack
+    --[no-]depth <depth>  deepen history of shallow clone
+    --[no-]shallow-since <time>
+                          deepen history of shallow repository based on time
+    --[no-]shallow-exclude <ref>
+                          deepen history of shallow clone, excluding ref
+    --[no-]deepen <n>     deepen history of shallow clone
+    --unshallow           convert to a complete repository
+    --[no-]update-shallow accept refs that update .git/shallow
+    --refmap <refmap>     specify fetch refmap
+    -o, --[no-]server-option <server-specific>
+                          option to transmit
+    -4, --[no-]ipv4       use IPv4 addresses only
+    -6, --[no-]ipv6       use IPv6 addresses only
+    --[no-]negotiation-restrict <revision>
+                          report that we have only objects reachable from this object
+    --[no-]negotiation-tip <revision>
+                          alias of --negotiation-restrict
+    --[no-]negotiation-include <revision>
+                          ensure this ref is always sent as a negotiation have
+    --[no-]show-forced-updates
+                          check for forced-updates on all updated branches
+    --[no-]set-upstream   set upstream for git pull/fetch
+
+
+real	0m0.002s
+user	0m0.000s
+sys	0m0.002s
+On branch main
+Your branch and 'origin/main' have diverged,
+and have 1 and 2 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+nothing to commit, working tree clean
+
+real	0m0.002s
+user	0m0.002s
+sys	0m0.000s
+kushal@fedora:~/src/kotlin/matchthreekotlin$ cd /home/kushal/src/kotlin/matchthreekotlin/; time git switch main; git status; time git remote show origin; time git fetch; time git pull --rebase origin main --strategy-option=theirs; time git status;
+Already on 'main'
+Your branch and 'origin/main' have diverged,
+and have 1 and 2 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+real	0m0.003s
+user	0m0.001s
+sys	0m0.001s
+On branch main
+Your branch and 'origin/main' have diverged,
+and have 1 and 2 different commits each, respectively.
+  (use "git pull" if you want to integrate the remote branch with yours)
+
+nothing to commit, working tree clean
+* remote origin
+  Fetch URL: git@github.com:kusl/matchthreekotlin.git
+  Push  URL: git@github.com:kusl/matchthreekotlin.git
+  HEAD branch: main
+  Remote branches:
+    main    tracked
+    rewrite tracked
+  Local branches configured for 'git pull':
+    main    merges with remote main
+    rewrite merges with remote rewrite
+  Local refs configured for 'git push':
+    main    pushes to main    (local out of date)
+    rewrite pushes to rewrite (fast-forwardable)
+
+real	0m0.470s
+user	0m0.007s
+sys	0m0.006s
+
+real	0m0.485s
+user	0m0.012s
+sys	0m0.007s
+From github.com:kusl/matchthreekotlin
+ * branch            main       -> FETCH_HEAD
+warning: skipped previously applied commit b518fa3
+hint: use --reapply-cherry-picks to include skipped commits
+hint: Disable this message with "git config set advice.skippedCherryPicks false"
+Successfully rebased and updated refs/heads/main.
+
+real	0m0.462s
+user	0m0.015s
+sys	0m0.019s
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+real	0m0.005s
+user	0m0.003s
+sys	0m0.001s
+kushal@fedora:~/src/kotlin/matchthreekotlin$ cd /home/kushal/src/kotlin/matchthreekotlin/; time bash export.sh >> /home/kushal/src/kotlin/matchthreekotlin/docs/llm/output.txt
+
+real	0m0.666s
+user	0m0.347s
+sys	0m0.419s
+kushal@fedora:~/src/kotlin/matchthreekotlin$ cd /home/kushal/src/kotlin/matchthreekotlin/; time bash export.sh >> /home/kushal/src/kotlin/matchthreekotlin/docs/llm/output.txt
+
+real	0m0.630s
+user	0m0.332s
+sys	0m0.423s
+kushal@fedora:~/src/kotlin/matchthreekotlin$ 
