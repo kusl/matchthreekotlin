@@ -1,0 +1,52 @@
+===============================================================================
+PROJECT EXPORT (GIT TRACKED ONLY)
+Generated: Sun Dec  6 10:38:21 AM EST 2026
+Project Path: /home/kushal/src/kotlin/matchthreekotlin
+===============================================================================
+
+DIRECTORY STRUCTURE:
+===================
+├── .gitattributes
+├── .gitignore
+└── export.sh
+
+FILE CONTENTS:
+==============
+
+================================================================================
+FILE: .gitattributes
+SIZE: .09 KB
+================================================================================
+
+* text=auto
+gradlew text eol=lf
+*.sh text eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
+
+
+================================================================================
+FILE: .gitignore
+SIZE: .25 KB
+================================================================================
+
+*.iml
+.gradle/
+.kotlin/
+build/
+/local.properties
+/captures
+.externalNativeBuild
+.cxx
+.DS_Store
+.idea/
+
+# Signing material: CI decodes the keystore into $RUNNER_TEMP, never into the checkout.
+*.keystore
+*.jks
+*.keystore.base64
+keystore.properties
+docs/llm/secrets.md
+
+
